@@ -1,16 +1,14 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm MortimerCotton
 
-<!--
-**MortimerCotton/MortimerCotton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building small tools and services with MortimerCotton.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MortimerCotton&theme=merko&hide_border=true" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=MortimerCotton&theme=merko&no-frame=true&row=1&column=4" />
+
+![Profile views](https://komarev.com/ghpvc/?username=MortimerCotton&color=7F52FF)
